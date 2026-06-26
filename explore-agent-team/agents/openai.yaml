@@ -1,0 +1,6 @@
+interface:
+  display_name: "Explore Agent Team"
+  short_description: "面向新人的证据化代码库导读"
+  default_prompt: "Use $explore-agent-team to analyze this repository and produce a 中文新人友好的业务逻辑报告 with evidence."
+policy:
+  allow_implicit_invocation: true
